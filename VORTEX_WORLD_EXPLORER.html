@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080b18">
+<title>VORTEX WORLD EXPLORER</title>
+<style>
+:root{--bg:#080b18;--panel:#11182b;--panel2:#17213a;--line:#273452;--text:#eef3ff;--muted:#a8b5d2;--cyan:#65e6ff;--purple:#a78bfa;--gold:#ffd166}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% -10%,#26305c 0,transparent 40%),radial-gradient(ellipse at 5% 30%,#142b48 0,transparent 35%),var(--bg);color:var(--text);font:15px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+header{padding:28px max(20px,calc((100% - 1180px)/2));border-bottom:1px solid var(--line);background:#080b18cc;position:sticky;top:0;z-index:5;backdrop-filter:blur(16px)}
+.brand{display:flex;align-items:center;gap:12px}.logo{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,#4f46e5,#06b6d4);font-size:23px}.brand h1{font-size:19px;letter-spacing:1.4px;margin:0}.brand small{color:var(--muted)}
+nav{display:flex;gap:8px;overflow:auto;margin-top:17px;padding-bottom:2px}button,.tab{border:1px solid var(--line);background:var(--panel);color:var(--text);padding:10px 14px;border-radius:12px;cursor:pointer;font:inherit;white-space:nowrap}button:hover,.tab.active{border-color:var(--cyan);background:#153044}
+main{max-width:1180px;margin:auto;padding:26px 18px 70px}.hero{padding:30px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(120deg,#18264aee,#10192eee);position:relative;overflow:hidden}.hero:after{content:"✦   ·      ✧        ·    ✦";position:absolute;right:20px;top:15px;color:#65e6ff66;font-size:30px;letter-spacing:9px}.eyebrow{color:var(--cyan);font-weight:700;letter-spacing:2px;font-size:12px}.hero h2{font-size:clamp(28px,5vw,46px);line-height:1.12;margin:10px 0}.hero p{max-width:700px;color:var(--muted)}.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.stat{background:#0a1226;border:1px solid var(--line);padding:9px 13px;border-radius:12px;color:var(--muted)}.stat b{color:white}
+.section{margin-top:30px}.section h2{margin:0 0 7px;font-size:24px}.sub{color:var(--muted);margin:0 0 17px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.card{background:linear-gradient(145deg,var(--panel),#0d1426);border:1px solid var(--line);border-radius:17px;padding:17px;min-width:0}.card h3{margin:5px 0 7px;font-size:17px}.card p{color:var(--muted);margin:0}.emoji{font-size:28px}.pill{display:inline-block;color:var(--cyan);font-size:11px;border:1px solid #2d6175;border-radius:20px;padding:3px 8px;margin-bottom:7px}
+.searchrow{display:flex;gap:10px;flex-wrap:wrap;margin:15px 0}.searchrow input,.searchrow select{flex:1;min-width:190px;background:#0b1224;color:white;border:1px solid var(--line);border-radius:12px;padding:12px;font:inherit}
+.country{display:flex;align-items:flex-start;gap:12px;cursor:pointer}.flag{font-size:30px;line-height:1.2}.country .meta{font-size:12px;color:var(--muted)}.country button{margin-top:10px;padding:7px 10px;font-size:13px}
+.detail{margin-top:16px;background:#0b1428;border:1px solid #34506b;border-radius:18px;padding:20px;display:none}.detail.show{display:block}.detail h3{font-size:24px;margin:0 0 8px}.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:15px 0}.fact{background:#141f36;border-radius:12px;padding:10px}.fact small{display:block;color:var(--muted)}.notice{font-size:13px;color:var(--gold);background:#332b16;border:1px solid #655327;padding:12px;border-radius:12px;margin-top:14px}
+footer{border-top:1px solid var(--line);padding:25px;text-align:center;color:var(--muted)}a{color:var(--cyan)}.hidden{display:none!important}
+@media(max-width:600px){header{padding:16px}.hero{padding:22px}.hero:after{display:none}.brand h1{font-size:16px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand"><div class="logo">✦</div><div><h1>VORTEX WORLD EXPLORER</h1><small>Jelajahi alam semesta, bumi, budaya, dan rasa</small></div></div>
+ <nav>
+  <button class="tab active" data-view="home">Beranda</button><button class="tab" data-view="universe">Alam Semesta</button><button class="tab" data-view="countries">195 Negara</button><button class="tab" data-view="food">Kuliner Dunia</button><button class="tab" data-view="culture">Budaya & Wisata</button>
+ </nav>
+</header>
+<main>
+<section id="home" class="view">
+ <div class="hero"><div class="eyebrow">KNOW MORE • EXPLORE FURTHER</div><h2>Satu planet.<br>Banyak dunia untuk dijelajahi.</h2><p>Ensiklopedia interaktif untuk mengenal ruang angkasa, planet, negara, sejarah, tempat terkenal, tradisi, dan makanan dari berbagai penjuru Bumi.</p>
+ <div class="stats"><div class="stat"><b>195</b> negara berdaulat*</div><div class="stat"><b>8</b> planet tata surya</div><div class="stat"><b>∞</b> hal untuk dipelajari</div></div></div>
+ <div class="section"><h2>Mulai penjelajahan</h2><p class="sub">Pilih topik yang ingin kamu pelajari.</p><div class="grid">
+ <article class="card"><div class="emoji">🌌</div><h3>Alam Semesta</h3><p>Galaksi, bintang, planet, bulan, lubang hitam, dan eksoplanet.</p></article>
+ <article class="card"><div class="emoji">🌍</div><h3>Negara di Bumi</h3><p>Profil negara, ibu kota, bendera, bahasa, mata uang, dan geografi.</p></article>
+ <article class="card"><div class="emoji">🍜</div><h3>Wisata Kuliner</h3><p>Kenali hidangan khas, bahan utama, dan asal-usul makanan.</p></article>
+ <article class="card"><div class="emoji">🏛️</div><h3>Budaya & Sejarah</h3><p>Bangunan bersejarah, festival, tradisi, seni, dan masyarakat.</p></article>
+ </div></div>
+ <div class="notice">*Daftar negara mengikuti 193 anggota PBB ditambah Palestina dan Vatikan. Wilayah dependensi dan teritori khusus tidak dihitung sebagai negara berdaulat. Data online dapat berubah dan perlu diverifikasi dari sumber resmi.</div>
+</section>
+<section id="universe" class="view hidden">
+ <div class="section"><div class="eyebrow">COSMIC KNOWLEDGE</div><h2>🌌 Menjelajahi Alam Semesta</h2><p class="sub">Dari lingkungan Bumi hingga struktur kosmos berskala besar.</p><div class="grid" id="spaceGrid"></div></div>
+ <div class="section"><h2>Apakah ada dunia lain?</h2><p class="sub">Istilah “dunia lain” bisa berarti planet lain yang nyata, atau konsep hipotetis dalam fisika dan filsafat.</p><div class="grid" id="otherGrid"></div></div>
+</section>
+<section id="countries" class="view hidden">
+ <div class="section"><div class="eyebrow">COUNTRY ATLAS</div><h2>🌍 Atlas Negara-Negara</h2><p class="sub">Cari negara untuk melihat informasi dasar. Data profil diambil dari REST Countries saat internet tersedia.</p>
+ <div class="searchrow"><input id="countrySearch" placeholder="Cari nama negara..." aria-label="Cari negara"><select id="regionFilter"><option value="">Semua kawasan</option><option>Africa</option><option>Americas</option><option>Asia</option><option>Europe</option><option>Oceania</option></select></div>
+ <div id="countryStatus" class="sub">Memuat data negara…</div><div class="grid" id="countryGrid"></div><div class="detail" id="countryDetail"></div>
+ </div>
+</section>
+<section id="food" class="view hidden">
+ <div class="section"><div class="eyebrow">TASTE THE PLANET</div><h2>🍲 Kuliner dari Berbagai Negara</h2><p class="sub">Contoh hidangan populer. Resep dan variasinya bisa berbeda menurut wilayah serta keluarga.</p>
+ <div class="searchrow"><input id="foodSearch" placeholder="Cari makanan atau negara…"></div><div class="grid" id="foodGrid"></div></div>
+</section>
+<section id="culture" class="view hidden">
+ <div class="section"><div class="eyebrow">PEOPLE • PLACE • HERITAGE</div><h2>🏛️ Budaya, Sejarah & Tempat Terkenal</h2><p class="sub">Contoh situs warisan, festival, seni, dan tradisi dari berbagai kawasan.</p><div class="grid" id="cultureGrid"></div></div>
+</section>
+</main>
+<footer>VORTEX WORLD EXPLORER · Belajar dengan rasa ingin tahu dan hormati keberagaman dunia.</footer>
+<script>
+const space=[
+["☀️","Matahari","Bintang pusat tata surya. Energinya berasal dari fusi nuklir di inti dan menjadi sumber utama cahaya serta panas bagi Bumi."],
+["🪐","Delapan planet","Merkurius, Venus, Bumi, Mars, Jupiter, Saturnus, Uranus, dan Neptunus. Planet kerdil seperti Pluto berada dalam kategori berbeda."],
+["🌙","Bulan dan satelit","Bulan adalah satelit alami Bumi. Planet lain juga memiliki satelit dengan ukuran dan karakteristik yang beragam."],
+["✨","Bintang","Bola gas panas yang menghasilkan energi melalui proses di bagian dalamnya. Warna bintang berkaitan dengan suhu permukaannya."],
+["🌌","Galaksi","Kumpulan bintang, gas, debu, dan materi gelap yang terikat gravitasi. Bima Sakti adalah galaksi tempat tata surya berada."],
+["🕳️","Lubang hitam","Wilayah ruang-waktu dengan gravitasi sangat kuat sehingga cahaya tidak dapat lolos setelah melewati horizon peristiwa."],
+["☄️","Komet dan asteroid","Benda kecil tata surya. Komet kaya es dan dapat membentuk koma serta ekor saat mendekati Matahari."],
+["🔭","Eksoplanet","Planet di luar tata surya. Ribuan eksoplanet telah dikonfirmasi; sebagian berada di zona yang memungkinkan air cair, tetapi belum tentu berpenghuni."]
+];
+const other=[
+["🛰️","Stasiun luar angkasa","Laboratorium yang mengorbit Bumi untuk eksperimen mikrogravitasi. Contohnya International Space Station."],
+["🌋","Mars","Dunia berbatu yang dingin dengan gunung berapi raksasa, lembah, dan bukti kuat bahwa air pernah mengalir di permukaannya."],
+["🌊","Europa","Salah satu bulan Jupiter. Bukti menunjukkan kemungkinan adanya samudra air asin di bawah lapisan esnya."],
+["💧","Enceladus","Bulan Saturnus yang menyemburkan partikel es dan uap air dari retakan dekat kutub selatan."],
+["🪐","Titan","Bulan Saturnus dengan atmosfer tebal dan danau serta sungai hidrokarbon cair di permukaannya."],
+["❔","Multiverse","Gagasan hipotetis bahwa alam semesta kita mungkin hanya satu dari banyak alam semesta. Belum ada bukti pengamatan yang memastikan keberadaannya."]
+];
+const foods=[
+["Indonesia","🇮🇩","Rendang","Daging dimasak lama dengan santan dan rempah; dikenal berasal dari tradisi Minangkabau."],
+["Jepang","🇯🇵","Sushi","Nasi bercuka yang dipadukan dengan ikan, sayur, atau bahan lain."],
+["Korea Selatan","🇰🇷","Kimchi","Sayuran fermentasi, sering memakai sawi putih, cabai, bawang putih, dan jahe."],
+["Thailand","🇹🇭","Pad Thai","Mi tumis dengan saus asam-manis-gurih, telur, tahu atau udang, dan kacang."],
+["Vietnam","🇻🇳","Phở","Sup mi beras dengan kaldu aromatik, rempah, dan irisan daging atau pilihan lain."],
+["Tiongkok","🇨🇳","Peking duck","Bebek panggang dengan kulit renyah, biasanya disajikan bersama panekuk tipis."],
+["India","🇮🇳","Biryani","Nasi berbumbu rempah yang dimasak bersama sayuran atau daging."],
+["Malaysia","🇲🇾","Nasi lemak","Nasi santan disajikan dengan sambal, ikan bilis, kacang, telur, dan pelengkap."],
+["Singapura","🇸🇬","Hainanese chicken rice","Ayam dengan nasi gurih, saus cabai, jahe, dan kecap."],
+["Filipina","🇵🇭","Adobo","Daging dimasak dengan cuka, kecap, bawang putih, dan rempah."],
+["Italia","🇮🇹","Pizza napoletana","Pizza beradonan lembut dengan tomat, mozzarella, dan basil."],
+["Prancis","🇫🇷","Croissant","Pastri berlapis mentega dengan tekstur renyah di luar."],
+["Spanyol","🇪🇸","Paella","Hidangan nasi berbumbu saffron dengan seafood, ayam, atau bahan lokal."],
+["Yunani","🇬🇷","Moussaka","Hidangan panggang berlapis terung, saus, dan daging atau variasi vegetarian."],
+["Jerman","🇩🇪","Pretzel","Roti berbentuk simpul dengan permukaan kecokelatan dan taburan garam."],
+["Inggris","🇬🇧","Fish and chips","Ikan berbalut tepung goreng dengan kentang goreng."],
+["Meksiko","🇲🇽","Tacos","Tortilla dengan isian daging, kacang, sayuran, salsa, atau kombinasi lain."],
+["Amerika Serikat","🇺🇸","Hamburger","Roti isi patty dan berbagai topping; memiliki banyak variasi regional."],
+["Brasil","🇧🇷","Feijoada","Semur kacang hitam dengan daging, disajikan bersama nasi dan pelengkap."],
+["Argentina","🇦🇷","Asado","Tradisi memanggang daging di atas api atau bara."],
+["Peru","🇵🇪","Ceviche","Ikan segar yang dimarinasi dengan jeruk nipis, bawang, cabai, dan ketumbar."],
+["Maroko","🇲🇦","Tagine","Masakan rebus lambat dalam wadah tanah liat berbentuk kerucut."],
+["Etiopia","🇪🇹","Injera","Roti pipih fermentasi dari teff yang disantap bersama lauk berbumbu."],
+["Turki","🇹🇷","Döner kebab","Daging yang dipanggang pada pemanggang vertikal dan disajikan dalam roti atau piring."],
+["Lebanon","🇱🇧","Hummus","Olesan kacang arab dengan tahini, lemon, dan bawang putih."],
+["Australia","🇦🇺","Meat pie","Pai gurih berisi daging dan saus."],
+["Selandia Baru","🇳🇿","Hāngī","Teknik memasak tradisional Māori menggunakan oven tanah."],
+["Kanada","🇨🇦","Poutine","Kentang goreng dengan cheese curds dan saus gravy."],
+["Swiss","🇨🇭","Fondue","Keju leleh yang disantap dengan potongan roti."],
+["Belanda","🇳🇱","Stroopwafel","Dua wafer tipis dengan isian sirup karamel."]
+];
+const cultures=[
+["🇮🇩","Borobudur","Indonesia","Kompleks candi Buddha abad ke-8/9 di Jawa Tengah; reliefnya menyimpan kisah dan ajaran."],
+["🇪🇬","Piramida Giza","Mesir","Kompleks monumen makam Mesir kuno yang menjadi salah satu ikon arsitektur dunia."],
+["🇮🇳","Taj Mahal","India","Mausoleum marmer putih di Agra, dibangun pada masa Kekaisaran Mughal."],
+["🇯🇵","Hanami","Jepang","Tradisi menikmati mekarnya bunga, terutama sakura, pada musim semi."],
+["🇧🇷","Karnaval","Brasil","Perayaan besar dengan parade, musik, kostum, dan tradisi samba."],
+["🇲🇽","Día de Muertos","Meksiko","Tradisi mengenang keluarga dan orang terkasih yang telah meninggal."],
+["🇨🇳","Tembok Besar","Tiongkok","Sistem benteng bersejarah yang dibangun dan diperluas lintas dinasti."],
+["🇬🇷","Akropolis Athena","Yunani","Kompleks situs kuno yang mencakup Parthenon dan terkait sejarah Athena."],
+["🇫🇷","Menara Eiffel","Prancis","Menara besi di Paris yang dibangun untuk Pameran Dunia 1889."],
+["🇵🇪","Machu Picchu","Peru","Kota peninggalan Inka di Pegunungan Andes."],
+["🇰🇪","Maasai Mara","Kenya","Kawasan konservasi satwa liar yang dikenal dengan migrasi besar herbivora."],
+["🇳🇿","Budaya Māori","Selandia Baru","Warisan masyarakat Māori mencakup bahasa, seni ukir, haka, dan hubungan dengan whenua."]
+];
+function cards(target,data,kind){document.getElementById(target).innerHTML=data.map(x=>`<article class="card"><div class="emoji">${x[0]}</div><h3>${x[1]}</h3><p>${x[2]}</p></article>`).join("")}
+cards("spaceGrid",space);cards("otherGrid",other);
+document.getElementById("foodGrid").innerHTML=foods.map(x=>`<article class="card food" data-search="${(x.join(" ")).toLowerCase()}"><div class="pill">${x[1]} ${x[0]}</div><h3>${x[2]}</h3><p>${x[3]}</p></article>`).join("");
+document.getElementById("cultureGrid").innerHTML=cultures.map(x=>`<article class="card"><div class="pill">${x[0]} ${x[2]}</div><h3>${x[1]}</h3><p>${x[3]}</p></article>`).join("");
+document.getElementById("foodSearch").addEventListener("input",e=>{let q=e.target.value.toLowerCase();document.querySelectorAll(".food").forEach(c=>c.classList.toggle("hidden",!c.dataset.search.includes(q)))});
+document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".tab").forEach(t=>t.classList.remove("active"));b.classList.add("active");document.querySelectorAll(".view").forEach(v=>v.classList.add("hidden"));document.getElementById(b.dataset.view).classList.remove("hidden");window.scrollTo({top:0,behavior:"smooth"})}));
+let countryData=[];
+const flag=code=>code?String.fromCodePoint(...code.toUpperCase().split("").map(c=>127397+c.charCodeAt(0))):"🏳️";
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function showCountries(){let q=document.getElementById("countrySearch").value.toLowerCase(),r=document.getElementById("regionFilter").value;let arr=countryData.filter(c=>(c.name.common.toLowerCase().includes(q)||c.name.official.toLowerCase().includes(q))&&(!r||c.region===r));document.getElementById("countryStatus").textContent=`Menampilkan ${arr.length} dari ${countryData.length} negara/wilayah yang dikembalikan sumber data.`;document.getElementById("countryGrid").innerHTML=arr.map(c=>`<article class="card country"><div class="flag">${c.flag?.svg?`<img src="${esc(c.flags.svg)}" alt="" style="width:42px;border-radius:4px">`:flag(c.cca2)}</div><div><h3>${esc(c.name.common)}</h3><div class="meta">${esc(c.region||"Kawasan tidak tersedia")} · ${esc(c.subregion||"")}</div><button onclick="countryDetail('${c.cca3}')">Lihat profil →</button></div></article>`).join("")||"<p>Negara tidak ditemukan.</p>"}
+window.countryDetail=function(code){let c=countryData.find(x=>x.cca3===code);if(!c)return;let langs=Object.values(c.languages||{}).join(", ")||"Tidak tersedia";let curr=Object.values(c.currencies||{}).map(x=>x.name+" ("+x.symbol+")").join(", ")||"Tidak tersedia";let cap=(c.capital||[]).join(", ")||"Tidak tersedia";let el=document.getElementById("countryDetail");el.innerHTML=`<h3>${flag(c.cca2)} ${esc(c.name.common)}</h3><p>${esc(c.name.official)}</p><div class="facts"><div class="fact"><small>Ibu kota</small>${esc(cap)}</div><div class="fact"><small>Kawasan</small>${esc(c.region)} · ${esc(c.subregion)}</div><div class="fact"><small>Populasi</small>${Number(c.population||0).toLocaleString("id-ID")}</div><div class="fact"><small>Luas</small>${Number(c.area||0).toLocaleString("id-ID")} km²</div><div class="fact"><small>Bahasa</small>${esc(langs)}</div><div class="fact"><small>Mata uang</small>${esc(curr)}</div><div class="fact"><small>Zona waktu</small>${esc((c.timezones||[]).join(", "))}</div><div class="fact"><small>Benua</small>${esc((c.continents||[]).join(", "))}</div></div><p><b>Nama penduduk:</b> ${esc(c.demonyms?.eng?.m||"Tidak tersedia")}</p><p><b>Negara tetangga (kode):</b> ${esc((c.borders||[]).join(", ")||"Tidak ada perbatasan darat")}</p><p><a href="${esc(c.maps?.googleMaps||"#")}" target="_blank" rel="noopener">Buka peta negara ↗</a> · <a href="${esc(ccoat(c.name.common))}" target="_blank" rel="noopener">Baca ensiklopedia ↗</a></p><div class="notice">Profil ini memuat data geografis dasar. Sejarah, kebijakan, budaya lokal, dan kuliner memiliki banyak variasi; gunakan sumber resmi dan sumber lokal untuk pendalaman.</div>`;el.classList.add("show");el.scrollIntoView({behavior:"smooth",block:"nearest"})};
+function ccoat(name){return "https://id.wikipedia.org/wiki/"+encodeURIComponent(name.replaceAll(" ","_"))}
+document.getElementById("countrySearch").addEventListener("input",showCountries);document.getElementById("regionFilter").addEventListener("change",showCountries);
+fetch("https://restcountries.com/v3.1/independent?status=true&fields=name,cca2,cca3,flags,capital,region,subregion,population,area,languages,currencies,timezones,continents,demonyms,borders,maps")
+.then(r=>{if(!r.ok)throw Error("API tidak merespons");return r.json()}).then(data=>{countryData=data.filter(c=>c.cca3).sort((a,b)=>a.name.common.localeCompare(b.name.common));showCountries()})
+.catch(()=>{document.getElementById("countryStatus").textContent="Tidak dapat mengambil atlas negara. Periksa koneksi internet lalu muat ulang halaman. Bagian alam semesta dan kuliner tetap dapat digunakan."});
+</script>
+</body></html>
